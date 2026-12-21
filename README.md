@@ -1,8 +1,16 @@
 # Furnito
 
-A mobile furniture shopping interface built with **React Native**, **Expo Router**, **TypeScript**, and **NativeWind**.
+Browse furniture by category, inspect a product and review a shopping bag in a React Native storefront. Built with Expo Router, TypeScript and NativeWind.
 
-The project focuses on reusable UI components, tab/stack navigation, dynamic product routes, product discovery, favorites, and a shopping-bag flow.
+**Türkçe** · Mobilya ürünlerini kategoriye göre incelemek, ürün ayrıntılarına ulaşmak ve sepeti görüntülemek için geliştirilmiş mobil arayüz.
+
+## Explore the interface
+
+- Start on **Home** and select a product to open its dynamic detail route.
+- Compare the **Favorites** and **Shopping Bag** screens with the product list.
+- For implementation details, see [routes](app/), [shared components](components/) and [sample data](data/).
+
+Run `npm run check` after installation to check TypeScript without emitting files.
 
 ## Preview
 
