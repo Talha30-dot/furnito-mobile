@@ -50,8 +50,8 @@ assets/
 ## Getting Started
 
 ```bash
-git clone https://github.com/Talha30-dot/furnito-app.git
-cd furnito-app
+git clone https://github.com/Talha30-dot/furnito-mobile.git
+cd furnito-mobile
 npm install
 npm start
 ```
